@@ -1,4 +1,4 @@
-**KAPPA depends on the following packages:**
+### **KAPPA depends on the following packages:**
 
 [YAML](https://github.com/jbeder/yaml-cpp)
 

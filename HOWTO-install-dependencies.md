@@ -27,6 +27,8 @@ This will install all default dependencies (yaml, amradillo, openblas) in the de
 
 **NOTE:** once all KAPPA dependencies have been installed, the user must set PATH and LD_LIBRARY_PATH variables to point to the right locations.
 
+---
+
 ### UPDATE -- 14/05/2020
 The manual installation of each third-party dependency through the script `./install-kappa-deps.pl` may be by-passed, at least on Linux machines, by directly installing the packages from their repositores with the following line:
 
